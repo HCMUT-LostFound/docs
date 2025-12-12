@@ -1,6 +1,6 @@
 /*primary color*/
 .bg-cream {
-    background-color: #FFF2E1;
+    background-color: #F7FAFC;
 }
 
 /*font*/
@@ -8,11 +8,36 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
-.bg-yellow-500 {
-    background-color: #F48C06;
+/* Blue color scheme matching app */
+.bg-yellow-500, .bg-blue-500 {
+    background-color: #4299E1;
 }
-.text-yellow-500 {
-    color: #F48C06;
+.text-yellow-500, .text-blue-500 {
+    color: #4299E1;
+}
+.border-blue-500 {
+    border-color: #4299E1;
+}
+.bg-primary {
+    background-color: #3182CE;
+}
+.text-primary {
+    color: #3182CE;
+}
+.border-primary {
+    border-color: #3182CE;
+}
+.bg-blue-primary {
+    background-color: #4299E1;
+}
+.text-blue-primary {
+    color: #4299E1;
+}
+.bg-blue-dark {
+    background-color: #2B6CB0;
+}
+.text-blue-dark {
+    color: #2B6CB0;
 }
 .floating { 
     animation-name: floating; 
@@ -38,4 +63,19 @@ body {
 }
 .text-darken {
     color: #2F327D;
+}
+
+/* Button hover effects */
+.bg-blue-500:hover, .bg-yellow-500:hover {
+    background-color: #3182CE;
+}
+
+/* Smooth transitions */
+button, a {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Shadow effects for cards */
+.shadow-blue {
+    box-shadow: 0 10px 25px rgba(66, 153, 225, 0.15);
 }
